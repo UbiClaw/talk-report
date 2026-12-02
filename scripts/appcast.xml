@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Talk Report</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Thu, 03 Dec 2026 04:15:15 +0900</pubDate>
+            <link>https://ubiclaw.pages.dev/app/talk-report/</link>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[카카오톡 대화를 TXT로 저장하고 말풍선이 있는 PDF로 만들어요.
+]]></description>
+            <enclosure url="https://github.com/UbiClaw/talk-report/releases/download/v1.0.0/Talk-Report-v1.0.0.dmg" length="3837599" type="application/octet-stream" sparkle:edSignature="XFxrMOJsXRfvol2IBFWd/COuHx5SU6ZFa9+Hd2d850v1oPTXU7v/6j6jFgYN/lOq8Jf03TFrQFUfTIgAeoqdCQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: WdgHrYuLdTN5OROEUyLQFNo04bu9E86+e9fy9N5U8f9fvm+adcSHn0TbgBEfXKqUjGjQ0Fbnlm+rxzyyytx1Dg==
+length: 1281
+-->

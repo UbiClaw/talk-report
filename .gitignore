@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+.DS_Store
+.venv/
+__pycache__/
+dist/
+*.dmg
+*.p12
+*.pfx
+
+# Keep the pinned signing archive in the private distribution checkout.
+identity.p12.aesgcm

@@ -1,0 +1,107 @@
+.collection-page.product-talk-report {
+  --ink: #182e42;
+  --muted: #496275;
+  --line: #d2dfe8;
+  --accent: #315873;
+  --cover-paper: #f2f6fa;
+  --paper: #fbfcfd;
+}
+
+.product-talk-report ::selection {
+  color: var(--ink);
+  background: #ffe6a0;
+}
+
+.report-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .84fr);
+  align-items: center;
+  gap: clamp(30px, 6vw, 92px);
+}
+
+.report-copy h1 {
+  font-size: clamp(38px, 5.5vw, 75px);
+  font-weight: 750;
+  line-height: 1.18;
+  letter-spacing: -.04em;
+  word-break: keep-all;
+}
+
+.report-copy > p:first-of-type {
+  max-width: 32em;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: clamp(15px, 1.35vw, 18px);
+  line-height: 1.75;
+  word-break: keep-all;
+}
+
+.report-copy .cover-actions { justify-content: start; }
+.report-copy .cover-download { background: var(--ink); }
+.report-copy .cover-download:hover { background: var(--accent); }
+.report-copy .cover-platform { color: var(--muted); }
+
+.report-demo {
+  width: min(100%, 410px);
+  justify-self: center;
+}
+
+.report-demo button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #e8f0f5;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.report-demo img { width: 100%; }
+.report-demo figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.product-talk-report .feature-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.product-talk-report .feature-title { grid-area: 1 / 1; }
+.product-talk-report .feature-indicator { grid-area: 1 / 2; }
+
+.report-text-stage {
+  display: grid;
+  place-items: center;
+  height: var(--stage-height);
+  padding: clamp(14px, 4vw, 38px);
+  background: var(--gallery-field);
+}
+
+.report-text-stage pre {
+  width: min(100%, 730px);
+  margin: 0;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font-size: clamp(12px, 1.35vw, 15px);
+  line-height: 1.85;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 670px) {
+  .report-cover { min-height: 0; padding-block: 32px; }
+  .report-layout { grid-template-columns: minmax(0, 1fr); }
+  .report-demo { justify-self: start; }
+}
+
+@media (max-width: 600px) {
+  .product-talk-report .feature-grid { grid-template-columns: minmax(0, 1fr); }
+  .product-talk-report .feature-gallery .feature { grid-template-columns: minmax(0, 1fr) auto; }
+  .product-talk-report .feature-description { grid-column: 1 / -1; }
+}

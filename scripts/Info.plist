@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleName</key><string>Talk Report</string>
+  <key>CFBundleDisplayName</key><string>Talk Report</string>
+  <key>CFBundleIdentifier</key><string>io.github.hoonably.talk-report</string>
+  <key>CFBundleExecutable</key><string>TalkReport</string>
+  <key>CFBundleIconFile</key><string>TalkReport</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.0.0</string>
+  <key>CFBundleVersion</key><string>16</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSDownloadsFolderUsageDescription</key><string>저장한 카카오톡 대화와 첨부 파일을 찾고, 새 대화 파일을 다운로드 폴더에 저장할 때 사용해요.</string>
+  <key>SUFeedURL</key><string>https://ubiclaw.pages.dev/app/talk-report/updates/appcast.xml</string>
+  <key>SUEnableAutomaticChecks</key><true/>
+  <key>SUAllowsAutomaticUpdates</key><false/>
+  <key>SUAutomaticallyUpdate</key><false/>
+  <key>SUEnableSystemProfiling</key><false/>
+  <key>SUVerifyUpdateBeforeExtraction</key><true/>
+  <key>SURequireSignedFeed</key><true/>
+  <key>SUSignedFeedFailureExpirationInterval</key><integer>0</integer>
+</dict></plist>
